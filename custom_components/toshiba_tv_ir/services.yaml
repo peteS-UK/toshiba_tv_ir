@@ -1,0 +1,50 @@
+send_command:
+  name: Send Command
+  description: Send a remote control button to the Toshiba TV
+  target:
+    entity:
+      integration: toshiba_tv_ir
+      domain: media_player
+  fields:
+    command:
+      name: Command
+      description: 'The button to send to the TV.'
+      required: true
+      selector:
+        select:
+          multiple: false
+          options:
+            - "0"
+            - "1"
+            - "2"
+            - "3"
+            - "4"
+            - "5"
+            - "6"
+            - "7"
+            - "8"
+            - "9"
+            - subtitle
+            - mute
+            - power
+            - cyclewindows
+            - time
+            - info
+            - text
+            - up
+            - down
+            - left
+            - right
+            - ok
+            - volumeup
+            - volumedown
+            - channelup
+            - channeldown
+            - exit
+            - epg
+            - red
+            - green
+            - yellow
+            - blue
+            - menu
+            - back

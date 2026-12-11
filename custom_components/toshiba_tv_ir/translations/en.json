@@ -1,0 +1,35 @@
+{
+  "title": "Toshiba TV (IR)",
+  "config": {
+    "error": {
+      "data": "Enter a name for your TV",
+      "invalid_emitter": "Select an available infrared emitter"
+    },
+    "abort": {
+      "no_emitters": "Set up an infrared emitter before adding this integration"
+    },
+    "step": {
+      "user": {
+        "data": {
+          "name": "Name of the Toshiba TV",
+          "infrared_entity_id": "Infrared emitter"
+        }
+      }
+    }
+  },
+  "options": {
+    "error": {
+      "invalid_emitter": "Select an available infrared emitter"
+    },
+    "abort": {
+      "no_emitters": "Set up an infrared emitter before changing settings"
+    },
+    "step": {
+      "init": {
+        "data": {
+          "infrared_entity_id": "Infrared emitter"
+        }
+      }
+    }
+  }
+}

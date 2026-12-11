@@ -1,0 +1,16 @@
+{
+  "domain": "toshiba_tv_ir",
+  "name": "Toshiba TV (IR)",
+  "codeowners": [
+    "@peteS-UK"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "infrared"
+  ],
+  "documentation": "https://github.com/peteS-UK/toshiba_tv_ir/blob/main/README.md",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/peteS-UK/toshiba_tv_ir/issues",
+  "requirements": [],
+  "version": "v0.1.0"
+}
